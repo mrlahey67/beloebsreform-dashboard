@@ -1,0 +1,540 @@
+/* =============================================================
+   Beløbsreformen-dashboard — design tokens
+   Palette: rolig, editorial, professionel. Mørk navy primary,
+   dæmpet rød som reformaccent, varme gråtoner.
+   ============================================================= */
+:root {
+  --color-bg: #fafaf7;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f4f3ef;
+  --color-border: #e4e1da;
+  --color-ink: #1a1d24;
+  --color-ink-muted: #5a5e68;
+  --color-ink-subtle: #8a8e96;
+
+  /* Dataseriefarver (vælges for høj kontrast og dataviz-egnethed) */
+  --series-behandling: #1f4068;     /* mørk navy — primær serie */
+  --series-kontrol: #8a8e96;        /* neutral grå — kontrolgruppe */
+  --series-positiv: #c07850;        /* terrakotta — positivlister */
+  --series-beloeb: #1f4068;
+  --series-supplerende: #5aa9a7;
+  --series-ft-beloeb: #4a6fa5;
+  --series-ft-suppl: #9fc0be;
+
+  --color-reform: #c0392b;          /* reform-accent (linjer, markeringer) */
+  --color-positive: #2d6a4f;
+  --color-negative: #9a2b2b;
+
+  --shadow-sm: 0 1px 2px rgba(26, 29, 36, 0.04);
+  --shadow-md: 0 2px 8px rgba(26, 29, 36, 0.06);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+    Arial, "Noto Sans", sans-serif;
+  --font-heading: "Charter", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --font-mono: "SF Mono", Consolas, "Liberation Mono", monospace;
+
+  --max-width: 1180px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.5em 0;
+  color: var(--color-ink);
+}
+
+h1 { font-size: 2.4rem; }
+h2 { font-size: 1.7rem; }
+h3 { font-size: 1.2rem; }
+
+p { margin: 0 0 1em 0; color: var(--color-ink-muted); }
+
+a {
+  color: var(--series-behandling);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* =============================================================
+   Layout
+   ============================================================= */
+.app {
+  min-height: 100vh;
+  padding: 0 1.5rem 4rem;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+section {
+  margin: 3.5rem auto;
+  max-width: var(--max-width);
+}
+
+section > .section-header {
+  margin-bottom: 1.75rem;
+}
+
+.section-header h2 {
+  margin-bottom: 0.35rem;
+}
+
+.section-header .eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-reform);
+  margin-bottom: 0.5rem;
+}
+
+.section-header p {
+  font-size: 1rem;
+  color: var(--color-ink-muted);
+  max-width: 62ch;
+  margin: 0;
+}
+
+/* =============================================================
+   Hero
+   ============================================================= */
+.hero {
+  padding: 3.5rem 0 2rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hero .eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-reform);
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  max-width: 22ch;
+  margin-bottom: 1rem;
+}
+
+.hero .lede {
+  font-size: 1.15rem;
+  line-height: 1.55;
+  color: var(--color-ink-muted);
+  max-width: 62ch;
+  margin-bottom: 0.5rem;
+}
+
+.hero .meta {
+  font-size: 0.88rem;
+  color: var(--color-ink-subtle);
+  margin-top: 1.5rem;
+}
+
+/* =============================================================
+   KPI cards
+   ============================================================= */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.kpi-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.4rem 1.3rem 1.2rem;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.kpi-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.kpi-card .label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-ink-subtle);
+  margin-bottom: 0.6rem;
+}
+
+.kpi-card .value {
+  font-family: var(--font-heading);
+  font-size: 2.4rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-ink);
+  margin-bottom: 0.35rem;
+  letter-spacing: -0.02em;
+}
+
+.kpi-card .value .unit {
+  font-size: 1rem;
+  color: var(--color-ink-muted);
+  font-weight: 400;
+  margin-left: 0.25rem;
+}
+
+.kpi-card .sublabel {
+  font-size: 0.82rem;
+  color: var(--color-ink-muted);
+  line-height: 1.4;
+}
+
+.kpi-card .significance {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.15rem 0.4rem;
+  margin-left: 0.4rem;
+  background: var(--color-surface-alt);
+  border-radius: var(--radius-sm);
+  color: var(--color-ink-muted);
+}
+
+.kpi-card[data-accent="primary"] {
+  border-top: 3px solid var(--series-behandling);
+}
+.kpi-card[data-accent="reform"] {
+  border-top: 3px solid var(--color-reform);
+}
+.kpi-card[data-accent="growth"] {
+  border-top: 3px solid var(--series-supplerende);
+}
+
+/* =============================================================
+   Chart blocks (shared by all charts)
+   ============================================================= */
+.chart-block {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.75rem 1.5rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.chart-wrapper {
+  margin: 0.5rem -0.5rem;
+}
+
+.chart-caption {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.92rem;
+  color: var(--color-ink-muted);
+  line-height: 1.6;
+  max-width: 70ch;
+}
+
+.chart-caption strong { color: var(--color-ink); }
+
+/* ---- Toggles (tidsserie) ---- */
+.chart-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.chart-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.85rem;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 0.82rem;
+  color: var(--color-ink-subtle);
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.15s ease, color 0.15s ease, opacity 0.15s ease;
+}
+
+.chart-toggle:hover {
+  background: #ebe9e2;
+}
+
+.chart-toggle.is-on {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  border-color: var(--color-ink-subtle);
+}
+
+.chart-toggle:not(.is-on) .toggle-swatch {
+  opacity: 0.35;
+}
+
+.toggle-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  flex: 0 0 auto;
+}
+
+/* ---- Legend (sammensaetning, DiD) ---- */
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.85rem;
+  color: var(--color-ink-muted);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legend-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  flex: 0 0 auto;
+}
+
+/* ---- Custom tooltip ---- */
+.chart-tooltip {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.85rem;
+  box-shadow: var(--shadow-md);
+  font-size: 0.82rem;
+  min-width: 220px;
+}
+
+.tooltip-date {
+  font-weight: 600;
+  color: var(--color-ink);
+  margin-bottom: 0.5rem;
+  font-size: 0.78rem;
+  text-transform: capitalize;
+}
+
+.tooltip-row {
+  display: grid;
+  grid-template-columns: 12px 1fr auto;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.15rem 0;
+  color: var(--color-ink-muted);
+}
+
+.tooltip-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.tooltip-label { font-size: 0.78rem; }
+
+.tooltip-value {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.tooltip-total {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  text-align: right;
+}
+
+/* =============================================================
+   Regression tables
+   ============================================================= */
+.regression-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 900px) {
+  .regression-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.regression-block {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.regression-header h3 { margin: 0 0 0.35rem 0; font-size: 1.1rem; }
+
+.regression-header p {
+  margin: 0 0 1.25rem 0;
+  font-size: 0.88rem;
+  color: var(--color-ink-muted);
+  max-width: 60ch;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin: 0 -0.25rem;
+}
+
+.regression-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.regression-table th,
+.regression-table td {
+  padding: 0.55rem 0.6rem;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.regression-table th {
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-ink-subtle);
+  background: var(--color-surface-alt);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.regression-table td.num,
+.regression-table th.num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.regression-table tr.is-key {
+  background: rgba(192, 57, 43, 0.04);
+}
+
+.regression-table tr.is-key td {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.regression-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--color-ink-muted);
+  border-top: 1px solid var(--color-border);
+}
+
+.regression-footer strong {
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+/* =============================================================
+   Methodology cards
+   ============================================================= */
+.method-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 780px) {
+  .method-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.method-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.4rem 1.5rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.method-card h3 {
+  font-size: 1.05rem;
+  margin: 0 0 0.75rem 0;
+  color: var(--color-ink);
+}
+
+.method-card p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--color-ink-muted);
+  margin: 0 0 0.75rem 0;
+}
+
+.method-card p:last-child { margin-bottom: 0; }
+.method-card strong { color: var(--color-ink); }
+
+.method-card--conclusion {
+  grid-column: 1 / -1;
+  background: var(--color-surface-alt);
+  border-left: 4px solid var(--series-behandling);
+}
+
+/* =============================================================
+   Site footer
+   ============================================================= */
+.site-footer {
+  margin-top: 4rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.82rem;
+  color: var(--color-ink-subtle);
+}
+
+.site-footer p { margin: 0; color: var(--color-ink-subtle); }
+.site-footer strong { color: var(--color-ink-muted); }
+
+/* =============================================================
+   Utilities
+   ============================================================= */
+.num-positive { color: var(--color-positive); }
+.num-negative { color: var(--color-negative); }
+.mono { font-family: var(--font-mono); }

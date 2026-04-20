@@ -1,0 +1,597 @@
+[
+  {
+    "dato": "2019-01-01",
+    "beloebsordningen": 5272,
+    "supplerende": 0,
+    "fasttrack_beloeb": 2231,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2019-02-01",
+    "beloebsordningen": 5307,
+    "supplerende": 0,
+    "fasttrack_beloeb": 2315,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2019-03-01",
+    "beloebsordningen": 5365,
+    "supplerende": 0,
+    "fasttrack_beloeb": 2430,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2019-04-01",
+    "beloebsordningen": 5462,
+    "supplerende": 0,
+    "fasttrack_beloeb": 2476,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2019-05-01",
+    "beloebsordningen": 5448,
+    "supplerende": 0,
+    "fasttrack_beloeb": 2500,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2019-06-01",
+    "beloebsordningen": 5556,
+    "supplerende": 0,
+    "fasttrack_beloeb": 2570,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2019-07-01",
+    "beloebsordningen": 5510,
+    "supplerende": 0,
+    "fasttrack_beloeb": 2597,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2019-08-01",
+    "beloebsordningen": 5524,
+    "supplerende": 0,
+    "fasttrack_beloeb": 2666,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2019-09-01",
+    "beloebsordningen": 5575,
+    "supplerende": 0,
+    "fasttrack_beloeb": 2779,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2019-10-01",
+    "beloebsordningen": 5575,
+    "supplerende": 0,
+    "fasttrack_beloeb": 2873,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2019-11-01",
+    "beloebsordningen": 5616,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3002,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2019-12-01",
+    "beloebsordningen": 5656,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3083,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-01-01",
+    "beloebsordningen": 5577,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3070,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-02-01",
+    "beloebsordningen": 5610,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3166,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-03-01",
+    "beloebsordningen": 5567,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3312,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-04-01",
+    "beloebsordningen": 5509,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3255,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-05-01",
+    "beloebsordningen": 5422,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3214,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-06-01",
+    "beloebsordningen": 5398,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3225,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-07-01",
+    "beloebsordningen": 5368,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3228,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-08-01",
+    "beloebsordningen": 5327,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3232,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-09-01",
+    "beloebsordningen": 5271,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3262,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-10-01",
+    "beloebsordningen": 5277,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3274,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-11-01",
+    "beloebsordningen": 5256,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3350,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2020-12-01",
+    "beloebsordningen": 5215,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3444,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-01-01",
+    "beloebsordningen": 5148,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3455,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-02-01",
+    "beloebsordningen": 5122,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3500,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-03-01",
+    "beloebsordningen": 5095,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3561,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-04-01",
+    "beloebsordningen": 5091,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3648,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-05-01",
+    "beloebsordningen": 4982,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3716,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-06-01",
+    "beloebsordningen": 4965,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3841,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-07-01",
+    "beloebsordningen": 4927,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3828,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-08-01",
+    "beloebsordningen": 4876,
+    "supplerende": 0,
+    "fasttrack_beloeb": 3994,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-09-01",
+    "beloebsordningen": 4856,
+    "supplerende": 0,
+    "fasttrack_beloeb": 4181,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-10-01",
+    "beloebsordningen": 4871,
+    "supplerende": 0,
+    "fasttrack_beloeb": 4386,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-11-01",
+    "beloebsordningen": 4862,
+    "supplerende": 0,
+    "fasttrack_beloeb": 4628,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2021-12-01",
+    "beloebsordningen": 4877,
+    "supplerende": 0,
+    "fasttrack_beloeb": 4835,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-01-01",
+    "beloebsordningen": 4796,
+    "supplerende": 0,
+    "fasttrack_beloeb": 5029,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-02-01",
+    "beloebsordningen": 4821,
+    "supplerende": 0,
+    "fasttrack_beloeb": 5230,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-03-01",
+    "beloebsordningen": 4865,
+    "supplerende": 0,
+    "fasttrack_beloeb": 5495,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-04-01",
+    "beloebsordningen": 4925,
+    "supplerende": 0,
+    "fasttrack_beloeb": 5793,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-05-01",
+    "beloebsordningen": 4899,
+    "supplerende": 0,
+    "fasttrack_beloeb": 6051,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-06-01",
+    "beloebsordningen": 4888,
+    "supplerende": 0,
+    "fasttrack_beloeb": 6267,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-07-01",
+    "beloebsordningen": 4869,
+    "supplerende": 0,
+    "fasttrack_beloeb": 6395,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-08-01",
+    "beloebsordningen": 4909,
+    "supplerende": 0,
+    "fasttrack_beloeb": 6746,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-09-01",
+    "beloebsordningen": 4909,
+    "supplerende": 0,
+    "fasttrack_beloeb": 7157,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-10-01",
+    "beloebsordningen": 4917,
+    "supplerende": 0,
+    "fasttrack_beloeb": 7496,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-11-01",
+    "beloebsordningen": 4942,
+    "supplerende": 0,
+    "fasttrack_beloeb": 7761,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2022-12-01",
+    "beloebsordningen": 4922,
+    "supplerende": 0,
+    "fasttrack_beloeb": 8047,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2023-01-01",
+    "beloebsordningen": 4920,
+    "supplerende": 0,
+    "fasttrack_beloeb": 8252,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2023-02-01",
+    "beloebsordningen": 4911,
+    "supplerende": 0,
+    "fasttrack_beloeb": 8522,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2023-03-01",
+    "beloebsordningen": 4929,
+    "supplerende": 0,
+    "fasttrack_beloeb": 8781,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2023-04-01",
+    "beloebsordningen": 4952,
+    "supplerende": 0,
+    "fasttrack_beloeb": 8967,
+    "fasttrack_suppl": 0
+  },
+  {
+    "dato": "2023-05-01",
+    "beloebsordningen": 4927,
+    "supplerende": 10,
+    "fasttrack_beloeb": 9150,
+    "fasttrack_suppl": 11
+  },
+  {
+    "dato": "2023-06-01",
+    "beloebsordningen": 4874,
+    "supplerende": 33,
+    "fasttrack_beloeb": 9300,
+    "fasttrack_suppl": 100
+  },
+  {
+    "dato": "2023-07-01",
+    "beloebsordningen": 4824,
+    "supplerende": 60,
+    "fasttrack_beloeb": 9442,
+    "fasttrack_suppl": 133
+  },
+  {
+    "dato": "2023-08-01",
+    "beloebsordningen": 4839,
+    "supplerende": 112,
+    "fasttrack_beloeb": 9726,
+    "fasttrack_suppl": 152
+  },
+  {
+    "dato": "2023-09-01",
+    "beloebsordningen": 4874,
+    "supplerende": 170,
+    "fasttrack_beloeb": 10113,
+    "fasttrack_suppl": 191
+  },
+  {
+    "dato": "2023-10-01",
+    "beloebsordningen": 4827,
+    "supplerende": 232,
+    "fasttrack_beloeb": 10242,
+    "fasttrack_suppl": 232
+  },
+  {
+    "dato": "2023-11-01",
+    "beloebsordningen": 4787,
+    "supplerende": 314,
+    "fasttrack_beloeb": 10279,
+    "fasttrack_suppl": 270
+  },
+  {
+    "dato": "2023-12-01",
+    "beloebsordningen": 4781,
+    "supplerende": 399,
+    "fasttrack_beloeb": 10490,
+    "fasttrack_suppl": 279
+  },
+  {
+    "dato": "2024-01-01",
+    "beloebsordningen": 4741,
+    "supplerende": 482,
+    "fasttrack_beloeb": 10594,
+    "fasttrack_suppl": 319
+  },
+  {
+    "dato": "2024-02-01",
+    "beloebsordningen": 4682,
+    "supplerende": 558,
+    "fasttrack_beloeb": 10724,
+    "fasttrack_suppl": 321
+  },
+  {
+    "dato": "2024-03-01",
+    "beloebsordningen": 4633,
+    "supplerende": 654,
+    "fasttrack_beloeb": 10873,
+    "fasttrack_suppl": 359
+  },
+  {
+    "dato": "2024-04-01",
+    "beloebsordningen": 4617,
+    "supplerende": 728,
+    "fasttrack_beloeb": 11095,
+    "fasttrack_suppl": 438
+  },
+  {
+    "dato": "2024-05-01",
+    "beloebsordningen": 4565,
+    "supplerende": 819,
+    "fasttrack_beloeb": 11085,
+    "fasttrack_suppl": 522
+  },
+  {
+    "dato": "2024-06-01",
+    "beloebsordningen": 4547,
+    "supplerende": 922,
+    "fasttrack_beloeb": 11169,
+    "fasttrack_suppl": 566
+  },
+  {
+    "dato": "2024-07-01",
+    "beloebsordningen": 4523,
+    "supplerende": 1017,
+    "fasttrack_beloeb": 11138,
+    "fasttrack_suppl": 623
+  },
+  {
+    "dato": "2024-08-01",
+    "beloebsordningen": 4548,
+    "supplerende": 1100,
+    "fasttrack_beloeb": 11329,
+    "fasttrack_suppl": 698
+  },
+  {
+    "dato": "2024-09-01",
+    "beloebsordningen": 4571,
+    "supplerende": 1185,
+    "fasttrack_beloeb": 11516,
+    "fasttrack_suppl": 741
+  },
+  {
+    "dato": "2024-10-01",
+    "beloebsordningen": 4535,
+    "supplerende": 1267,
+    "fasttrack_beloeb": 11505,
+    "fasttrack_suppl": 771
+  },
+  {
+    "dato": "2024-11-01",
+    "beloebsordningen": 4527,
+    "supplerende": 1416,
+    "fasttrack_beloeb": 11539,
+    "fasttrack_suppl": 797
+  },
+  {
+    "dato": "2024-12-01",
+    "beloebsordningen": 4499,
+    "supplerende": 1492,
+    "fasttrack_beloeb": 11576,
+    "fasttrack_suppl": 809
+  },
+  {
+    "dato": "2025-01-01",
+    "beloebsordningen": 4430,
+    "supplerende": 1563,
+    "fasttrack_beloeb": 11448,
+    "fasttrack_suppl": 871
+  },
+  {
+    "dato": "2025-02-01",
+    "beloebsordningen": 4414,
+    "supplerende": 1639,
+    "fasttrack_beloeb": 11513,
+    "fasttrack_suppl": 917
+  },
+  {
+    "dato": "2025-03-01",
+    "beloebsordningen": 4407,
+    "supplerende": 1801,
+    "fasttrack_beloeb": 11695,
+    "fasttrack_suppl": 941
+  },
+  {
+    "dato": "2025-04-01",
+    "beloebsordningen": 4381,
+    "supplerende": 1889,
+    "fasttrack_beloeb": 11802,
+    "fasttrack_suppl": 1004
+  },
+  {
+    "dato": "2025-05-01",
+    "beloebsordningen": 4352,
+    "supplerende": 1981,
+    "fasttrack_beloeb": 11742,
+    "fasttrack_suppl": 1059
+  },
+  {
+    "dato": "2025-06-01",
+    "beloebsordningen": 4355,
+    "supplerende": 2058,
+    "fasttrack_beloeb": 11613,
+    "fasttrack_suppl": 1135
+  },
+  {
+    "dato": "2025-07-01",
+    "beloebsordningen": 4354,
+    "supplerende": 2209,
+    "fasttrack_beloeb": 11499,
+    "fasttrack_suppl": 1092
+  },
+  {
+    "dato": "2025-08-01",
+    "beloebsordningen": 4403,
+    "supplerende": 2345,
+    "fasttrack_beloeb": 11525,
+    "fasttrack_suppl": 1169
+  },
+  {
+    "dato": "2025-09-01",
+    "beloebsordningen": 4433,
+    "supplerende": 2512,
+    "fasttrack_beloeb": 11674,
+    "fasttrack_suppl": 1128
+  },
+  {
+    "dato": "2025-10-01",
+    "beloebsordningen": 4417,
+    "supplerende": 2632,
+    "fasttrack_beloeb": 11646,
+    "fasttrack_suppl": 1275
+  },
+  {
+    "dato": "2025-11-01",
+    "beloebsordningen": 4417,
+    "supplerende": 2746,
+    "fasttrack_beloeb": 11605,
+    "fasttrack_suppl": 1357
+  },
+  {
+    "dato": "2025-12-01",
+    "beloebsordningen": 4430,
+    "supplerende": 2854,
+    "fasttrack_beloeb": 11595,
+    "fasttrack_suppl": 1193
+  },
+  {
+    "dato": "2026-01-01",
+    "beloebsordningen": 4453,
+    "supplerende": 2931,
+    "fasttrack_beloeb": 11214,
+    "fasttrack_suppl": 1333
+  }
+]

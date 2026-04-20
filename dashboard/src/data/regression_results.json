@@ -1,0 +1,88 @@
+{
+  "its": {
+    "n_obs": 84,
+    "r_squared": 0.9778,
+    "adj_r_squared": 0.977,
+    "parameters": [
+      {
+        "name": "const",
+        "label": "Intercept (β₀)",
+        "coef": 6954.005,
+        "se": 185.573,
+        "t": 37.473,
+        "p": 2.5285832513126592e-307,
+        "significance": "***"
+      },
+      {
+        "name": "tid",
+        "label": "Trend pr. måned (β₁)",
+        "coef": 98.229,
+        "se": 8.427,
+        "t": 11.657,
+        "p": 2.111435163129041e-31,
+        "significance": "***"
+      },
+      {
+        "name": "post_reform",
+        "label": "Niveauspring v. reform (β₂)",
+        "coef": 2113.999,
+        "se": 303.274,
+        "t": 6.971,
+        "p": 3.156267205184259e-12,
+        "significance": "***"
+      },
+      {
+        "name": "tid_efter_reform",
+        "label": "Trend-ændring efter reform (β₃)",
+        "coef": 95.681,
+        "se": 9.79,
+        "t": 9.773,
+        "p": 1.4672824043837377e-22,
+        "significance": "***"
+      }
+    ]
+  },
+  "did": {
+    "n_obs": 168,
+    "r_squared": 0.8086,
+    "adj_r_squared": 0.8051,
+    "parameters": [
+      {
+        "name": "const",
+        "label": "Intercept (α)",
+        "coef": 84.203,
+        "se": 1.218,
+        "t": 69.114,
+        "p": 0.0,
+        "significance": "***"
+      },
+      {
+        "name": "behandling_dummy",
+        "label": "Behandlingsgruppe (β₁)",
+        "coef": -14.853,
+        "se": 2.091,
+        "t": -7.103,
+        "p": 1.2238259300974708e-12,
+        "significance": "***"
+      },
+      {
+        "name": "post",
+        "label": "Post-reform (β₂)",
+        "coef": 18.525,
+        "se": 1.241,
+        "t": 14.934,
+        "p": 1.9913091952992412e-50,
+        "significance": "***"
+      },
+      {
+        "name": "did",
+        "label": "DiD-estimat (β₃)",
+        "coef": 38.85,
+        "se": 3.186,
+        "t": 12.194,
+        "p": 3.3487983969621785e-34,
+        "significance": "***"
+      }
+    ]
+  }
+}

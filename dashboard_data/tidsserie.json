@@ -1,0 +1,512 @@
+[
+  {
+    "dato": "2019-01-01",
+    "behandling": 7503,
+    "kontrol": 54308,
+    "positivlister": 346
+  },
+  {
+    "dato": "2019-02-01",
+    "behandling": 7622,
+    "kontrol": 55305,
+    "positivlister": 354
+  },
+  {
+    "dato": "2019-03-01",
+    "behandling": 7795,
+    "kontrol": 56430,
+    "positivlister": 359
+  },
+  {
+    "dato": "2019-04-01",
+    "behandling": 7938,
+    "kontrol": 57142,
+    "positivlister": 359
+  },
+  {
+    "dato": "2019-05-01",
+    "behandling": 7948,
+    "kontrol": 57257,
+    "positivlister": 375
+  },
+  {
+    "dato": "2019-06-01",
+    "behandling": 8126,
+    "kontrol": 58016,
+    "positivlister": 382
+  },
+  {
+    "dato": "2019-07-01",
+    "behandling": 8107,
+    "kontrol": 57545,
+    "positivlister": 364
+  },
+  {
+    "dato": "2019-08-01",
+    "behandling": 8190,
+    "kontrol": 57878,
+    "positivlister": 381
+  },
+  {
+    "dato": "2019-09-01",
+    "behandling": 8354,
+    "kontrol": 57947,
+    "positivlister": 405
+  },
+  {
+    "dato": "2019-10-01",
+    "behandling": 8448,
+    "kontrol": 58109,
+    "positivlister": 402
+  },
+  {
+    "dato": "2019-11-01",
+    "behandling": 8618,
+    "kontrol": 58695,
+    "positivlister": 430
+  },
+  {
+    "dato": "2019-12-01",
+    "behandling": 8739,
+    "kontrol": 59188,
+    "positivlister": 422
+  },
+  {
+    "dato": "2020-01-01",
+    "behandling": 8647,
+    "kontrol": 56485,
+    "positivlister": 411
+  },
+  {
+    "dato": "2020-02-01",
+    "behandling": 8776,
+    "kontrol": 57493,
+    "positivlister": 423
+  },
+  {
+    "dato": "2020-03-01",
+    "behandling": 8879,
+    "kontrol": 57656,
+    "positivlister": 429
+  },
+  {
+    "dato": "2020-04-01",
+    "behandling": 8764,
+    "kontrol": 55517,
+    "positivlister": 424
+  },
+  {
+    "dato": "2020-05-01",
+    "behandling": 8636,
+    "kontrol": 55495,
+    "positivlister": 431
+  },
+  {
+    "dato": "2020-06-01",
+    "behandling": 8623,
+    "kontrol": 56498,
+    "positivlister": 416
+  },
+  {
+    "dato": "2020-07-01",
+    "behandling": 8596,
+    "kontrol": 56231,
+    "positivlister": 405
+  },
+  {
+    "dato": "2020-08-01",
+    "behandling": 8559,
+    "kontrol": 56670,
+    "positivlister": 407
+  },
+  {
+    "dato": "2020-09-01",
+    "behandling": 8533,
+    "kontrol": 57339,
+    "positivlister": 405
+  },
+  {
+    "dato": "2020-10-01",
+    "behandling": 8551,
+    "kontrol": 57731,
+    "positivlister": 418
+  },
+  {
+    "dato": "2020-11-01",
+    "behandling": 8606,
+    "kontrol": 58470,
+    "positivlister": 427
+  },
+  {
+    "dato": "2020-12-01",
+    "behandling": 8659,
+    "kontrol": 58868,
+    "positivlister": 419
+  },
+  {
+    "dato": "2021-01-01",
+    "behandling": 8603,
+    "kontrol": 56110,
+    "positivlister": 423
+  },
+  {
+    "dato": "2021-02-01",
+    "behandling": 8622,
+    "kontrol": 56762,
+    "positivlister": 441
+  },
+  {
+    "dato": "2021-03-01",
+    "behandling": 8656,
+    "kontrol": 58264,
+    "positivlister": 455
+  },
+  {
+    "dato": "2021-04-01",
+    "behandling": 8739,
+    "kontrol": 59575,
+    "positivlister": 459
+  },
+  {
+    "dato": "2021-05-01",
+    "behandling": 8698,
+    "kontrol": 60890,
+    "positivlister": 467
+  },
+  {
+    "dato": "2021-06-01",
+    "behandling": 8806,
+    "kontrol": 62003,
+    "positivlister": 461
+  },
+  {
+    "dato": "2021-07-01",
+    "behandling": 8755,
+    "kontrol": 61786,
+    "positivlister": 449
+  },
+  {
+    "dato": "2021-08-01",
+    "behandling": 8870,
+    "kontrol": 62617,
+    "positivlister": 442
+  },
+  {
+    "dato": "2021-09-01",
+    "behandling": 9037,
+    "kontrol": 63959,
+    "positivlister": 450
+  },
+  {
+    "dato": "2021-10-01",
+    "behandling": 9257,
+    "kontrol": 65055,
+    "positivlister": 465
+  },
+  {
+    "dato": "2021-11-01",
+    "behandling": 9490,
+    "kontrol": 66640,
+    "positivlister": 474
+  },
+  {
+    "dato": "2021-12-01",
+    "behandling": 9712,
+    "kontrol": 67356,
+    "positivlister": 481
+  },
+  {
+    "dato": "2022-01-01",
+    "behandling": 9825,
+    "kontrol": 65140,
+    "positivlister": 487
+  },
+  {
+    "dato": "2022-02-01",
+    "behandling": 10051,
+    "kontrol": 66415,
+    "positivlister": 501
+  },
+  {
+    "dato": "2022-03-01",
+    "behandling": 10360,
+    "kontrol": 68491,
+    "positivlister": 515
+  },
+  {
+    "dato": "2022-04-01",
+    "behandling": 10718,
+    "kontrol": 69530,
+    "positivlister": 520
+  },
+  {
+    "dato": "2022-05-01",
+    "behandling": 10950,
+    "kontrol": 70544,
+    "positivlister": 527
+  },
+  {
+    "dato": "2022-06-01",
+    "behandling": 11155,
+    "kontrol": 71473,
+    "positivlister": 525
+  },
+  {
+    "dato": "2022-07-01",
+    "behandling": 11264,
+    "kontrol": 71116,
+    "positivlister": 528
+  },
+  {
+    "dato": "2022-08-01",
+    "behandling": 11655,
+    "kontrol": 71799,
+    "positivlister": 544
+  },
+  {
+    "dato": "2022-09-01",
+    "behandling": 12066,
+    "kontrol": 72663,
+    "positivlister": 543
+  },
+  {
+    "dato": "2022-10-01",
+    "behandling": 12413,
+    "kontrol": 73112,
+    "positivlister": 567
+  },
+  {
+    "dato": "2022-11-01",
+    "behandling": 12703,
+    "kontrol": 73590,
+    "positivlister": 587
+  },
+  {
+    "dato": "2022-12-01",
+    "behandling": 12969,
+    "kontrol": 73865,
+    "positivlister": 594
+  },
+  {
+    "dato": "2023-01-01",
+    "behandling": 13172,
+    "kontrol": 71653,
+    "positivlister": 594
+  },
+  {
+    "dato": "2023-02-01",
+    "behandling": 13433,
+    "kontrol": 72577,
+    "positivlister": 599
+  },
+  {
+    "dato": "2023-03-01",
+    "behandling": 13710,
+    "kontrol": 74034,
+    "positivlister": 615
+  },
+  {
+    "dato": "2023-04-01",
+    "behandling": 13919,
+    "kontrol": 74757,
+    "positivlister": 623
+  },
+  {
+    "dato": "2023-05-01",
+    "behandling": 14098,
+    "kontrol": 75489,
+    "positivlister": 628
+  },
+  {
+    "dato": "2023-06-01",
+    "behandling": 14307,
+    "kontrol": 76200,
+    "positivlister": 632
+  },
+  {
+    "dato": "2023-07-01",
+    "behandling": 14459,
+    "kontrol": 75333,
+    "positivlister": 641
+  },
+  {
+    "dato": "2023-08-01",
+    "behandling": 14829,
+    "kontrol": 75602,
+    "positivlister": 648
+  },
+  {
+    "dato": "2023-09-01",
+    "behandling": 15348,
+    "kontrol": 76035,
+    "positivlister": 659
+  },
+  {
+    "dato": "2023-10-01",
+    "behandling": 15533,
+    "kontrol": 76145,
+    "positivlister": 663
+  },
+  {
+    "dato": "2023-11-01",
+    "behandling": 15650,
+    "kontrol": 76336,
+    "positivlister": 664
+  },
+  {
+    "dato": "2023-12-01",
+    "behandling": 15949,
+    "kontrol": 76162,
+    "positivlister": 664
+  },
+  {
+    "dato": "2024-01-01",
+    "behandling": 16136,
+    "kontrol": 73533,
+    "positivlister": 650
+  },
+  {
+    "dato": "2024-02-01",
+    "behandling": 16285,
+    "kontrol": 74040,
+    "positivlister": 713
+  },
+  {
+    "dato": "2024-03-01",
+    "behandling": 16519,
+    "kontrol": 75059,
+    "positivlister": 742
+  },
+  {
+    "dato": "2024-04-01",
+    "behandling": 16878,
+    "kontrol": 75892,
+    "positivlister": 786
+  },
+  {
+    "dato": "2024-05-01",
+    "behandling": 16991,
+    "kontrol": 76329,
+    "positivlister": 809
+  },
+  {
+    "dato": "2024-06-01",
+    "behandling": 17204,
+    "kontrol": 76829,
+    "positivlister": 825
+  },
+  {
+    "dato": "2024-07-01",
+    "behandling": 17301,
+    "kontrol": 76101,
+    "positivlister": 854
+  },
+  {
+    "dato": "2024-08-01",
+    "behandling": 17675,
+    "kontrol": 76172,
+    "positivlister": 869
+  },
+  {
+    "dato": "2024-09-01",
+    "behandling": 18013,
+    "kontrol": 76566,
+    "positivlister": 870
+  },
+  {
+    "dato": "2024-10-01",
+    "behandling": 18078,
+    "kontrol": 76650,
+    "positivlister": 887
+  },
+  {
+    "dato": "2024-11-01",
+    "behandling": 18279,
+    "kontrol": 76889,
+    "positivlister": 909
+  },
+  {
+    "dato": "2024-12-01",
+    "behandling": 18376,
+    "kontrol": 76599,
+    "positivlister": 920
+  },
+  {
+    "dato": "2025-01-01",
+    "behandling": 18312,
+    "kontrol": 74149,
+    "positivlister": 929
+  },
+  {
+    "dato": "2025-02-01",
+    "behandling": 18483,
+    "kontrol": 74406,
+    "positivlister": 938
+  },
+  {
+    "dato": "2025-03-01",
+    "behandling": 18844,
+    "kontrol": 75651,
+    "positivlister": 964
+  },
+  {
+    "dato": "2025-04-01",
+    "behandling": 19076,
+    "kontrol": 76390,
+    "positivlister": 976
+  },
+  {
+    "dato": "2025-05-01",
+    "behandling": 19134,
+    "kontrol": 76976,
+    "positivlister": 1019
+  },
+  {
+    "dato": "2025-06-01",
+    "behandling": 19161,
+    "kontrol": 77619,
+    "positivlister": 1068
+  },
+  {
+    "dato": "2025-07-01",
+    "behandling": 19154,
+    "kontrol": 76817,
+    "positivlister": 1087
+  },
+  {
+    "dato": "2025-08-01",
+    "behandling": 19442,
+    "kontrol": 76898,
+    "positivlister": 1115
+  },
+  {
+    "dato": "2025-09-01",
+    "behandling": 19747,
+    "kontrol": 77121,
+    "positivlister": 1138
+  },
+  {
+    "dato": "2025-10-01",
+    "behandling": 19970,
+    "kontrol": 77219,
+    "positivlister": 1159
+  },
+  {
+    "dato": "2025-11-01",
+    "behandling": 20125,
+    "kontrol": 77039,
+    "positivlister": 1168
+  },
+  {
+    "dato": "2025-12-01",
+    "behandling": 20072,
+    "kontrol": 76785,
+    "positivlister": 1179
+  },
+  {
+    "dato": "2026-01-01",
+    "behandling": 19931,
+    "kontrol": 74384,
+    "positivlister": 1228
+  }
+]

@@ -1,0 +1,427 @@
+[
+  {
+    "dato": "2019-01-01",
+    "behandling_idx": 54.73,
+    "kontrol_idx": 73.36
+  },
+  {
+    "dato": "2019-02-01",
+    "behandling_idx": 55.59,
+    "kontrol_idx": 74.7
+  },
+  {
+    "dato": "2019-03-01",
+    "behandling_idx": 56.86,
+    "kontrol_idx": 76.22
+  },
+  {
+    "dato": "2019-04-01",
+    "behandling_idx": 57.9,
+    "kontrol_idx": 77.18
+  },
+  {
+    "dato": "2019-05-01",
+    "behandling_idx": 57.97,
+    "kontrol_idx": 77.34
+  },
+  {
+    "dato": "2019-06-01",
+    "behandling_idx": 59.27,
+    "kontrol_idx": 78.36
+  },
+  {
+    "dato": "2019-07-01",
+    "behandling_idx": 59.13,
+    "kontrol_idx": 77.73
+  },
+  {
+    "dato": "2019-08-01",
+    "behandling_idx": 59.74,
+    "kontrol_idx": 78.18
+  },
+  {
+    "dato": "2019-09-01",
+    "behandling_idx": 60.93,
+    "kontrol_idx": 78.27
+  },
+  {
+    "dato": "2019-10-01",
+    "behandling_idx": 61.62,
+    "kontrol_idx": 78.49
+  },
+  {
+    "dato": "2019-11-01",
+    "behandling_idx": 62.86,
+    "kontrol_idx": 79.28
+  },
+  {
+    "dato": "2019-12-01",
+    "behandling_idx": 63.74,
+    "kontrol_idx": 79.95
+  },
+  {
+    "dato": "2020-01-01",
+    "behandling_idx": 63.07,
+    "kontrol_idx": 76.3
+  },
+  {
+    "dato": "2020-02-01",
+    "behandling_idx": 64.01,
+    "kontrol_idx": 77.66
+  },
+  {
+    "dato": "2020-03-01",
+    "behandling_idx": 64.76,
+    "kontrol_idx": 77.88
+  },
+  {
+    "dato": "2020-04-01",
+    "behandling_idx": 63.92,
+    "kontrol_idx": 74.99
+  },
+  {
+    "dato": "2020-05-01",
+    "behandling_idx": 62.99,
+    "kontrol_idx": 74.96
+  },
+  {
+    "dato": "2020-06-01",
+    "behandling_idx": 62.9,
+    "kontrol_idx": 76.31
+  },
+  {
+    "dato": "2020-07-01",
+    "behandling_idx": 62.7,
+    "kontrol_idx": 75.95
+  },
+  {
+    "dato": "2020-08-01",
+    "behandling_idx": 62.43,
+    "kontrol_idx": 76.55
+  },
+  {
+    "dato": "2020-09-01",
+    "behandling_idx": 62.24,
+    "kontrol_idx": 77.45
+  },
+  {
+    "dato": "2020-10-01",
+    "behandling_idx": 62.37,
+    "kontrol_idx": 77.98
+  },
+  {
+    "dato": "2020-11-01",
+    "behandling_idx": 62.77,
+    "kontrol_idx": 78.98
+  },
+  {
+    "dato": "2020-12-01",
+    "behandling_idx": 63.16,
+    "kontrol_idx": 79.51
+  },
+  {
+    "dato": "2021-01-01",
+    "behandling_idx": 62.75,
+    "kontrol_idx": 75.79
+  },
+  {
+    "dato": "2021-02-01",
+    "behandling_idx": 62.89,
+    "kontrol_idx": 76.67
+  },
+  {
+    "dato": "2021-03-01",
+    "behandling_idx": 63.14,
+    "kontrol_idx": 78.7
+  },
+  {
+    "dato": "2021-04-01",
+    "behandling_idx": 63.74,
+    "kontrol_idx": 80.47
+  },
+  {
+    "dato": "2021-05-01",
+    "behandling_idx": 63.44,
+    "kontrol_idx": 82.25
+  },
+  {
+    "dato": "2021-06-01",
+    "behandling_idx": 64.23,
+    "kontrol_idx": 83.75
+  },
+  {
+    "dato": "2021-07-01",
+    "behandling_idx": 63.86,
+    "kontrol_idx": 83.46
+  },
+  {
+    "dato": "2021-08-01",
+    "behandling_idx": 64.7,
+    "kontrol_idx": 84.58
+  },
+  {
+    "dato": "2021-09-01",
+    "behandling_idx": 65.92,
+    "kontrol_idx": 86.39
+  },
+  {
+    "dato": "2021-10-01",
+    "behandling_idx": 67.52,
+    "kontrol_idx": 87.87
+  },
+  {
+    "dato": "2021-11-01",
+    "behandling_idx": 69.22,
+    "kontrol_idx": 90.01
+  },
+  {
+    "dato": "2021-12-01",
+    "behandling_idx": 70.84,
+    "kontrol_idx": 90.98
+  },
+  {
+    "dato": "2022-01-01",
+    "behandling_idx": 71.66,
+    "kontrol_idx": 87.99
+  },
+  {
+    "dato": "2022-02-01",
+    "behandling_idx": 73.31,
+    "kontrol_idx": 89.71
+  },
+  {
+    "dato": "2022-03-01",
+    "behandling_idx": 75.57,
+    "kontrol_idx": 92.51
+  },
+  {
+    "dato": "2022-04-01",
+    "behandling_idx": 78.18,
+    "kontrol_idx": 93.92
+  },
+  {
+    "dato": "2022-05-01",
+    "behandling_idx": 79.87,
+    "kontrol_idx": 95.29
+  },
+  {
+    "dato": "2022-06-01",
+    "behandling_idx": 81.36,
+    "kontrol_idx": 96.54
+  },
+  {
+    "dato": "2022-07-01",
+    "behandling_idx": 82.16,
+    "kontrol_idx": 96.06
+  },
+  {
+    "dato": "2022-08-01",
+    "behandling_idx": 85.01,
+    "kontrol_idx": 96.98
+  },
+  {
+    "dato": "2022-09-01",
+    "behandling_idx": 88.01,
+    "kontrol_idx": 98.15
+  },
+  {
+    "dato": "2022-10-01",
+    "behandling_idx": 90.54,
+    "kontrol_idx": 98.75
+  },
+  {
+    "dato": "2022-11-01",
+    "behandling_idx": 92.65,
+    "kontrol_idx": 99.4
+  },
+  {
+    "dato": "2022-12-01",
+    "behandling_idx": 94.6,
+    "kontrol_idx": 99.77
+  },
+  {
+    "dato": "2023-01-01",
+    "behandling_idx": 96.08,
+    "kontrol_idx": 96.78
+  },
+  {
+    "dato": "2023-02-01",
+    "behandling_idx": 97.98,
+    "kontrol_idx": 98.03
+  },
+  {
+    "dato": "2023-03-01",
+    "behandling_idx": 100.0,
+    "kontrol_idx": 100.0
+  },
+  {
+    "dato": "2023-04-01",
+    "behandling_idx": 101.52,
+    "kontrol_idx": 100.98
+  },
+  {
+    "dato": "2023-05-01",
+    "behandling_idx": 102.83,
+    "kontrol_idx": 101.97
+  },
+  {
+    "dato": "2023-06-01",
+    "behandling_idx": 104.35,
+    "kontrol_idx": 102.93
+  },
+  {
+    "dato": "2023-07-01",
+    "behandling_idx": 105.46,
+    "kontrol_idx": 101.75
+  },
+  {
+    "dato": "2023-08-01",
+    "behandling_idx": 108.16,
+    "kontrol_idx": 102.12
+  },
+  {
+    "dato": "2023-09-01",
+    "behandling_idx": 111.95,
+    "kontrol_idx": 102.7
+  },
+  {
+    "dato": "2023-10-01",
+    "behandling_idx": 113.3,
+    "kontrol_idx": 102.85
+  },
+  {
+    "dato": "2023-11-01",
+    "behandling_idx": 114.15,
+    "kontrol_idx": 103.11
+  },
+  {
+    "dato": "2023-12-01",
+    "behandling_idx": 116.33,
+    "kontrol_idx": 102.87
+  },
+  {
+    "dato": "2024-01-01",
+    "behandling_idx": 117.7,
+    "kontrol_idx": 99.32
+  },
+  {
+    "dato": "2024-02-01",
+    "behandling_idx": 118.78,
+    "kontrol_idx": 100.01
+  },
+  {
+    "dato": "2024-03-01",
+    "behandling_idx": 120.49,
+    "kontrol_idx": 101.38
+  },
+  {
+    "dato": "2024-04-01",
+    "behandling_idx": 123.11,
+    "kontrol_idx": 102.51
+  },
+  {
+    "dato": "2024-05-01",
+    "behandling_idx": 123.93,
+    "kontrol_idx": 103.1
+  },
+  {
+    "dato": "2024-06-01",
+    "behandling_idx": 125.49,
+    "kontrol_idx": 103.78
+  },
+  {
+    "dato": "2024-07-01",
+    "behandling_idx": 126.19,
+    "kontrol_idx": 102.79
+  },
+  {
+    "dato": "2024-08-01",
+    "behandling_idx": 128.92,
+    "kontrol_idx": 102.89
+  },
+  {
+    "dato": "2024-09-01",
+    "behandling_idx": 131.39,
+    "kontrol_idx": 103.42
+  },
+  {
+    "dato": "2024-10-01",
+    "behandling_idx": 131.86,
+    "kontrol_idx": 103.53
+  },
+  {
+    "dato": "2024-11-01",
+    "behandling_idx": 133.33,
+    "kontrol_idx": 103.86
+  },
+  {
+    "dato": "2024-12-01",
+    "behandling_idx": 134.03,
+    "kontrol_idx": 103.46
+  },
+  {
+    "dato": "2025-01-01",
+    "behandling_idx": 133.57,
+    "kontrol_idx": 100.16
+  },
+  {
+    "dato": "2025-02-01",
+    "behandling_idx": 134.81,
+    "kontrol_idx": 100.5
+  },
+  {
+    "dato": "2025-03-01",
+    "behandling_idx": 137.45,
+    "kontrol_idx": 102.18
+  },
+  {
+    "dato": "2025-04-01",
+    "behandling_idx": 139.14,
+    "kontrol_idx": 103.18
+  },
+  {
+    "dato": "2025-05-01",
+    "behandling_idx": 139.56,
+    "kontrol_idx": 103.97
+  },
+  {
+    "dato": "2025-06-01",
+    "behandling_idx": 139.76,
+    "kontrol_idx": 104.84
+  },
+  {
+    "dato": "2025-07-01",
+    "behandling_idx": 139.71,
+    "kontrol_idx": 103.76
+  },
+  {
+    "dato": "2025-08-01",
+    "behandling_idx": 141.81,
+    "kontrol_idx": 103.87
+  },
+  {
+    "dato": "2025-09-01",
+    "behandling_idx": 144.03,
+    "kontrol_idx": 104.17
+  },
+  {
+    "dato": "2025-10-01",
+    "behandling_idx": 145.66,
+    "kontrol_idx": 104.3
+  },
+  {
+    "dato": "2025-11-01",
+    "behandling_idx": 146.79,
+    "kontrol_idx": 104.06
+  },
+  {
+    "dato": "2025-12-01",
+    "behandling_idx": 146.4,
+    "kontrol_idx": 103.72
+  },
+  {
+    "dato": "2026-01-01",
+    "behandling_idx": 145.38,
+    "kontrol_idx": 100.47
+  }
+]

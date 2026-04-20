@@ -1,0 +1,36 @@
+{
+  "reform_dato": "2023-04-01",
+  "seneste_maaned": "2026-01-01",
+  "behandlingsgruppe": {
+    "pre_reform_avg_12m": 12184,
+    "post_reform_avg_12m": 15253,
+    "aendring_absolut": 3069,
+    "aendring_pct": 25.2,
+    "seneste_vaerdi": 19931
+  },
+  "gamle_beloebsordning": {
+    "pre_reform_avg_12m": 4912,
+    "post_reform_avg_12m": 4812,
+    "aendring_pct": -2.0,
+    "substitution_note": "Begrænset substitution — den nye ordning tiltrækker primært ny arbejdskraft"
+  },
+  "supplerende_ordning": {
+    "start_dato": "2023-05-01",
+    "seneste_vaerdi": 2931,
+    "note": "Ordningen eksisterede ikke før reformen — ren netto-effekt"
+  },
+  "its": {
+    "niveauspring": 2114,
+    "niveauspring_p": 3.156267205184259e-12,
+    "trend_aendring": 96,
+    "trend_aendring_p": 1.4672824043837377e-22,
+    "trend_pre": 98,
+    "r_squared": 0.9778
+  },
+  "did": {
+    "estimat_indekspoint": 38.85,
+    "se": 3.19,
+    "p_vaerdi": 3.3487983969621785e-34,
+    "fortolkning": "Behandlingsgruppen voksede 38.9 procentpoint mere end kontrolgruppen efter reformen, relativt til marts 2023-niveauet"
+  }
+}
